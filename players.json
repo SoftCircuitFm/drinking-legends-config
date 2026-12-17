@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "players": [
+    {
+      "playerName": "[1] Local Player",
+      "badges": [
+        "christmas_2026",
+        "new_year_2027",
+        "world_anniversary",
+        "special_guest",
+        "event_attendee",
+        "tournament_winner",
+        "staff"
+      ]
+    },
+    {
+      "playerName": "Participant1",
+      "badges": [
+        "staff_admin",
+        "staff_moderator",
+        "staff",
+        "supporter",
+        "vip",
+        "vip_plus",
+        "christmas_2026",
+        "new_year_2027",
+        "world_anniversary",
+        "special_guest",
+        "event_attendee",
+        "tournament_winner"
+      ]
+    }
+  ],
+  "dateGrants": [
+    {
+      "badgeId": "world_anniversary",
+      "startUnix": 1797552000,
+      "endUnix": 1797638399
+    },
+    {
+      "badgeId": "christmas_2026",
+      "startUnix": 1798070400,
+      "endUnix": 1798415999
+    },
+    {
+      "badgeId": "new_year_2027",
+      "startUnix": 1798675200,
+      "endUnix": 1798934399
+    }
+  ]
+}
