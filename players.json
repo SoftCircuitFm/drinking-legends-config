@@ -10,7 +10,9 @@
         "special_guest",
         "event_attendee",
         "tournament_winner",
-        "staff"
+        "staff",
+        "vip",
+        "vip_plus",
       ]
     },
     {
