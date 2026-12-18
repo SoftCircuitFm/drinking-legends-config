@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "players": [
     {
       "playerName": "[1] Local Player",
@@ -29,6 +29,22 @@
         "event_attendee",
         "tournament_winner"
       ]
+    },
+    {
+      "playerName": "xRaMbo",
+      "badges": ["vip"]
+    },
+    {
+      "playerName": "BorderFU",
+      "badges": ["vip"]
+    },
+    {
+      "playerName": "JD 草",
+      "badges": ["vip_plus"]
+    },
+    {
+      "playerName": "joshi_james",
+      "badges": ["vip"]
     }
   ],
   "dateGrants": [
