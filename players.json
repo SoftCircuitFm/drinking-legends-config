@@ -15,9 +15,15 @@
         "vip_plus",
       ]
     },
-      "players": [
     {
       "playerName": "KalaniLynx",
+      "badges": [
+        "world_anniversary",
+        "staff",
+      ]
+    },    
+    {
+      "playerName": "Kexren",
       "badges": [
         "world_anniversary",
         "staff",
