@@ -60,7 +60,13 @@
     {
       "playerName": "joshi_james",
       "badges": ["vip"]
-    }
+    },
+    {
+      "playerName": "KalaniLynx",
+      "badges": [
+      "world_anniversary"
+      ]
+    },
   ],
   "dateGrants": [
     {
