@@ -11,7 +11,7 @@
         "tournament_winner",
         "staff",
         "vip",
-        "vip_plus",
+        "vip_plus"
       ]
     },
     {
@@ -19,37 +19,39 @@
       "badges": [
         "world_anniversary",
         "staff",
+        "bouncer"
       ]
     },
     {
       "playerName": "f1c8",
       "badges": [
-        "staff",
+        "staff"
       ]
     },
     {
       "playerName": "--NAMELESS--",
       "badges": [
-        "staff",
+        "staff"
       ]
     },
     {
       "playerName": "Stelft",
       "badges": [
-        "staff",
+        "staff"
       ]
-    },   
+    },
     {
       "playerName": "itsDK",
       "badges": [
         "staff",
+        "bouncer"
       ]
-    },    
+    },
     {
       "playerName": "Kexren",
       "badges": [
         "world_anniversary",
-        "staff",
+        "staff"
       ]
     },
     {
@@ -70,36 +72,88 @@
     },
     {
       "playerName": "xRaMbo",
-      "badges": ["vip"]
+      "badges": [
+        "vip"
+      ]
     },
     {
       "playerName": "BorderFU",
-      "badges": ["vip"]
+      "badges": [
+        "vip"
+      ]
     },
     {
       "playerName": "JD 草",
-      "badges": ["vip_plus"]
+      "badges": [
+        "vip_plus"
+      ]
     },
     {
       "playerName": "joshi_james",
-      "badges": ["vip"]
+      "badges": [
+        "vip",
+        "bouncer"
+      ]
     },
     {
       "playerName": "tisneyi",
       "badges": [
-      "world_anniversary"
+        "world_anniversary"
       ]
     },
+    {
+      "playerName": "CrySlow",
+      "badges": [
+        "bouncer"
+      ]
+    },
+    {
+      "playerName": "StreamMom",
+      "badges": [
+        "bouncer"
+      ]
+    },
+    {
+      "playerName": "Savatron67",
+      "badges": [
+        "bouncer"
+      ]
+    },
+    {
+      "playerName": "lululuds",
+      "badges": [
+        "bouncer"
+      ]
+    },
+    {
+      "playerName": "Dre4dful4nim4ul",
+      "badges": [
+        "bouncer"
+      ]
+    },
+    {
+      "playerName": "Damp Draken",
+      "badges": [
+        "bouncer"
+      ]
+    },
+    {
+      "playerName": "Ashura Mikoto",
+      "badges": [
+        "bouncer"
+      ]
+    },
+    {
+      "playerName": "GhostofLucifer",
+      "badges": [
+        "bouncer"
+      ]
+    }
   ],
   "dateGrants": [
     {
-      "badgeId": "world_anniversary",
-      "startUnix": 1797552000,
-      "endUnix": 1797638399
-    },
-    {
       "badgeId": "christmas_2026",
-      "startUnix": 1798070400,
+      "startUnix": 1798156800,
       "endUnix": 1798415999
     },
     {
